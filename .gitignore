@@ -1,0 +1,11 @@
+*.exe
+*.obj
+*.o
+*.log
+*.suo
+*.user
+*.dll
+*.pdb
+Debug/
+Release/
+.vs/
